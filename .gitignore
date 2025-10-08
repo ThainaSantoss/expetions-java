@@ -1,10 +1,11 @@
 # Eclipse
-course/.metadata/
-course/.classpath
-course/.project
-course/.settings/
+.metadata/
+.settings/
+.classpath
+.project
 
 # Build
+bin/
 course/bin/
 
 # Compiled class file
