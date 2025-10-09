@@ -12,12 +12,6 @@ Durante o desafio, foram propostas **três soluções** para o mesmo problema:
     
  3.   **Solução eficiente** — com tratamento adequado de exceções, resultando em um código mais limpo, seguro e de fácil manutenção.
 
-##  Diagrama 
-
-A classe principal utilizada no projeto é `Reservation`, representada pelo diagrama abaixo:
-
-
-
 ## Como Executar
 
 Clone este repositório: 
